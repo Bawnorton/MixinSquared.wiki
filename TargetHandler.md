@@ -33,7 +33,7 @@ You may want to stop this mixin from always giving a warning when the mod doesn'
 
 This can be done like so:
 ```java
-@Mixin(value = TargetClass.class, priority = 1500) // make sure the priority is higher than the target mixin
+@Mixin(value = TargetClass.class, priority = 1500) // priority is higher than the target mixin
 public abstract class TargetClassMixinSquared {
     @TargetHandler(
         mixin = "com.bawnorton.mixin.TargetClassMixin", 
