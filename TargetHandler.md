@@ -51,6 +51,7 @@ public abstract class TargetClassMixinSquared {
     }
 }
 ```
+The target handler can target other mod's mixin squared mixins as long as the priority is higher.
 
 ## Prefixes:
 <table>
