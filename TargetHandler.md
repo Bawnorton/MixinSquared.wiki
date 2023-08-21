@@ -3,13 +3,59 @@
 The handler takes in 3 arguments:
 - `mixin`: The fully qualified class name for the mixin the handler originates from.
 - `name`: The name of the handler method.
-- `prefix`: The prefix added to the front of handler methods by Mixin (See this [table](#prefixes) for the prefixes)
+- `prefix`: The prefix added to the front of handler methods by Mixin 
+  - Optional, will match all prefixes if not specifed
+  - See the [table](#prefixes) below for the prefixes
 
+When targetting a mixin'd handler with an injector, set the method parameter to `@MixinSquared:Handler` to delegate the targetting to the dynamic selector.
 
-## Prefixes
+## Example:
+
+Let's say the following mixin exists:
+```java
+@Mixin(TargetClass.class)
+public abstract class TargetClassMixin {
+    @Redirect(
+        method = "targetMethod", 
+        at = @At(
+            value = "INVOKE", 
+            target = "Ltarget/Class;damage(Lpackage/to/class/DamageSource;F)Z"
+        )
+    )
+    private boolean handleDamage(TargetClass instance, DamageSource source, float amount) {
+        if(!AnotherMod.handleDamage(source, amount) {
+            LOGGER.warn("Could not handle damage");
+        }
+    }
+}
+```
+You may want to stop this mixin from always giving a warning when the mod doesn't handle the damage, and instead reduce the level to debug.
+
+This can be done like so:
+```java
+@Mixin(value = TargetClass.class, priority = 1500) // make sure the priority is higher than the target mixin
+public abstract class TargetClassMixinSquared {
+    @TargetHandler(
+        mixin = "com.bawnorton.mixin.TargetClassMixin", 
+        name = "handleDamage"
+    )
+    @Redirect(
+        method = "@MixinSquared:Handler", 
+        at = @At(
+            value = "INVOKE", 
+            target = "org/slf4j/Logger.warn(Ljava/lang/String;)V"
+        )
+    )
+    private void reduceLogLevel(Logger instance, String message) {
+        instance.debug(message);
+    }
+}
+```
+
+## Prefixes:
 <table>
     <tr>
-        <th style="width:150px">Annotation</th>
+        <th>Annotation</th>
         <th>Prefix</th>
     </tr>
     <tr>
@@ -37,8 +83,7 @@ The handler takes in 3 arguments:
         <td>redirect</td>
     </tr>
     <tr>
-        <td><i>Mixin Extras</i></td>
-        <td></td>
+        <td colspan="2"><b>Mixin Extras</b></td>
     </tr>
     <tr>
         <td><b>@ModifyExpressionValue</b></td>
