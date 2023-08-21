@@ -1,5 +1,5 @@
 Welcome to the MixinSquared wiki.
 
 Features:
-- [TargetHandler](/TargetHandler)
+- [TargetHandler](/Bawnorton/MixinSquared/wiki/TargetHandler)
 - [TargetHandlerCall]() # TODO
