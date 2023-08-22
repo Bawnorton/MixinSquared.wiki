@@ -2,15 +2,18 @@
 
 The `@TargetHandler` selector allows any injector to target a handler that was added to the mixin'd class. 
 
-The handler takes in 3 arguments:
+The handler takes in 2 required and 2 optional arguments:
 - `mixin`: The fully qualified class name for the mixin the handler originates from.
 - `name`: The name of the handler method.
   - This must be the exact name of the handler in the target mixin, if the handler is prefixed with the modid, then the `name` argument must also.
 - `prefix`: The prefix added to the front of handler methods by Mixin.
-  - Optional, will match all prefixes if not specifed.
+  - Optional, will match the first prefix if not specified.
   - See the [table](#prefixes) below for the prefixes.
+- `print`: Print all possible candidates for the selector
+  - Optional
+  - Due to the limitations of selectors this will print until the first match is found.
 
-When targetting a mixin'd handler with an injector, set the method parameter to `@MixinSquared:Handler` to delegate the targetting to the dynamic selector.
+When targetting a mixin'd handler with an injector, set the method parameter to `@MixinSquared:Handler` to delegate the targeting to the dynamic selector.
 
 ## Example:
 
