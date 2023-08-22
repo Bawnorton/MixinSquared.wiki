@@ -1,6 +1,6 @@
 # Target Handler
 
-`@TargetHandler` allows any injector to target a handler that was added to the mixin'd class. 
+The `@TargetHandler` selector allows any injector to target a handler that was added to the mixin'd class. 
 
 The handler takes in 3 arguments:
 - `mixin`: The fully qualified class name for the mixin the handler originates from.
