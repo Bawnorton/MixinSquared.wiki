@@ -3,7 +3,7 @@
 The handler takes in 3 arguments:
 - `mixin`: The fully qualified class name for the mixin the handler originates from.
 - `name`: The name of the handler method.
-  - This must be the exact name of the handler in the target mixin, if the handler includes the modid, then the `name` argument must also.
+  - This must be the exact name of the handler in the target mixin, if the handler is prefixed with the modid, then the `name` argument must also.
 - `prefix`: The prefix added to the front of handler methods by Mixin 
   - Optional, will match all prefixes if not specifed
   - See the [table](#prefixes) below for the prefixes
