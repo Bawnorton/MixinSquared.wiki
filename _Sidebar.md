@@ -1,2 +1,2 @@
 # Selectors
-- # [TargetHandler](https://github.com/Bawnorton/MixinSquared/wiki/TargetHandler)
+- **[TargetHandler](https://github.com/Bawnorton/MixinSquared/wiki/TargetHandler)**
