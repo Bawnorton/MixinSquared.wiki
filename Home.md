@@ -27,7 +27,7 @@ public abstract class TargetClassMixin {
         method = "targetMethod", 
         at = @At(
             value = "INVOKE", 
-            target = "Ltarget/Class;damage(Lpackage/to/class/DamageSource;F)Z"
+            target = "Lpackage/to/TargetClass;damage(Lpackage/to/class/DamageSource;F)Z"
         )
     )
     private boolean handleDamage(TargetClass instance, DamageSource source, float amount) {
