@@ -1,5 +1,3 @@
-# Mixin Canceller
-
 MixinSquared provides a way to cancel the application of Mixins that would normally be out of a user's control as other mod's mixins are not passed through their `IMixinConfigPlugin`.
 
 ## Implementation
