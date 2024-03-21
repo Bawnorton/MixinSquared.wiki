@@ -14,7 +14,6 @@ The handler takes in two required and two optional arguments:
     - See the [table](#prefixes) below for the prefixes.
 - `print`: Print all possible candidates for the selector
     - Optional
-    - Due to the limitations of selectors, this will print until the first match is found.
 
 When targetting a mixin'd handler with an injector, set the method parameter to `@MixinSquared:Handler` to delegate the targeting to the dynamic selector.
 
