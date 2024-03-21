@@ -5,9 +5,10 @@ The `@TargetHandler` selector allows any injector to target a handler that was a
 The handler takes in two required and two optional arguments:
 - `mixin`: The fully qualified class name for the mixin the handler originates from.
     - Required
-- `name`: The name of the handler method.
+- `name`: The name of the handler method. Optionally followed by the descriptor.
     - Required
     - This must be the exact name of the handler in the target mixin, if the handler is prefixed with the modid, then the `name` argument must also.
+    - As of `0.1.2-beta.5` the `name` argument behaves the same as the default selector's `target` such that now it can accept a full descriptor.
 - `prefix`: The prefix added to the front of handler methods by Mixin.
     - Optional, will match the first prefix if not specified.
     - See the [table](#prefixes) below for the prefixes.
