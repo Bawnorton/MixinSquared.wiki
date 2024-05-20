@@ -37,7 +37,7 @@ public class YourModMixinAnnotationAdjuster implements MixinAnnotationAdjuster {
 }
 ```
 ### Note:
-All `AdjustableAnnotationNode` classes that are provided all have `getAttribute`, `setAttribute` and `withAttribute` helper methods for querying and adjusting the annotation they represent. <br>
+All `AdjustableAnnotationNode` classes that are provide have `getAttribute`, `setAttribute` and `withAttribute` helper methods for querying and adjusting the annotation they represent. <br>
 `AdjustableAnnotationNode` can represent an annotation that is not recognised but there will be no helper methods, instead you can use:
 
 - `<T>get(String key)` -> `Optional<T>` to query an attribute.
