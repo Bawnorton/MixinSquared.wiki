@@ -1,5 +1,7 @@
 MixinSquared provides a way to cancel the application of Mixins that would normally be out of a user's control as other mod's mixins are not passed through their `IMixinConfigPlugin`.
 
+If you wish to only cancel a specific injector, the [Annotation Adjuster](https://github.com/Bawnorton/MixinSquared/Wiki/Annotation_Adjuster) may be more suitable.
+
 ## Implementation
 Using the canceller is quite simple, all you need to do is implement the `MixinCanceller` interface and then register it.
 ```java
