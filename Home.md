@@ -1,6 +1,8 @@
 # Target Handler
 
-## ⚠️ Usage of MixinSquared on a maintained project is discouraged ⚠️<br>Making a PR or raising an issue would be more suitable
+<hr>
+⚠️ Usage of MixinSquared on a maintained project is discouraged ⚠️<br>Making a PR or raising an issue would be more suitable 
+<hr>
 
 The `@TargetHandler` selector allows any injector to target a handler that was added to the mixin'd class.
 
