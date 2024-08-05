@@ -1,3 +1,7 @@
+<hr>
+⚠️ Usage of MixinSquared on a maintained project is discouraged ⚠️<br>Making a PR or raising an issue would be more suitable 
+<hr>
+
 MixinSquared provides a way to cancel the application of Mixins that would normally be out of a user's control as other mod's mixins are not passed through their `IMixinConfigPlugin`.
 
 If you wish to only cancel a specific injector, the [Annotation Adjuster](https://github.com/Bawnorton/MixinSquared/wiki/Mixin-Annotation-Adjuster) may be more suitable.
