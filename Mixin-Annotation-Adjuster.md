@@ -1,3 +1,7 @@
+<hr>
+⚠️ Usage of MixinSquared on a maintained project is discouraged ⚠️<br>Making a PR or raising an issue would be more suitable 
+<hr>
+
 MixinSquared provides a way to manipulate the annotations used in Mixins that would normally be out of a user's control as other mod's mixins are not passed through their `IMixinConfigPlugin`.
 
 ## Implementation
