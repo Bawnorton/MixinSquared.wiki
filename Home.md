@@ -65,6 +65,9 @@ public abstract class TargetClassMixinSquared {
 ```
 The target handler can target other mod's mixin squared mixins as long as the priority is higher.
 
+#### Note:
+`@TargetHandler` can also target merged methods (non-handler methods)
+
 ### More Examples:
 <details>
     <summary>Targeting a handler with a specific prefix</summary>
