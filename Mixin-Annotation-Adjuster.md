@@ -11,7 +11,7 @@ public class YourModMixinAnnotationAdjuster implements MixinAnnotationAdjuster {
     @Override
     public AdjustableAnnotationNode adjust(List<String> targetClassNames, String mixinClassName, MethodNode method, AdjustableAnnotationNode annotation) {
         // To leave the annotation unchanged simply:
-        /* return annotation; */
+        return annotation;
 
         // You can check if you're inside a specific mixin and targeting a specific annotation:
         if(!mixinClassName.equals("com.bawnorton.sandbox.mixin.LivingEntityMixin")) return annotation;
