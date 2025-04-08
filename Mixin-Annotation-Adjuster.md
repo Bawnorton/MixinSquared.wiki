@@ -13,7 +13,7 @@ public class YourModMixinAnnotationAdjuster implements MixinAnnotationAdjuster {
         // To leave the annotation unchanged simply:
         /* return annotation; */
 
-        // You can check if you're inside a specific mixin and targeting a specific annotation:
+        // You can check if you're inside a specific mixin and targetting a specific annotation:
         if(!mixinClassName.equals("com.bawnorton.sandbox.mixin.LivingEntityMixin")) return annotation;
         if(!annotation.is(WrapOperation.class)) return annotation;
 
