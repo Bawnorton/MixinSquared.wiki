@@ -40,6 +40,29 @@ public class YourModMixinAnnotationAdjuster implements MixinAnnotationAdjuster {
     }
 }
 ```
+### Dealing with Obfuscation: 
+Available in 0.3.0-beta.1+
+
+Since the Annotation Adjuster interacts with what Mixin uses as keys for the refmap (i. e At.target()) you may want to remap the remappable parts of the annotation first before making your changes as once a change is made to a refmap key, the remapped value will not be found, causing the mixin to fail to find its target.  
+
+By using `RemappableAnnotationNode#applyRefmap`, the refmap will be applied earlier in the process, allowing you to make changes to the remapped values.  
+
+Example Usage:
+```java
+// compare against unobfuscated name 
+if(injectAnnotatioNode.getMethod().contains("someMethod(II)Z")) {       
+    // remap to obfuscated name: someMethod(II)Z -> obfuscated_name(II)Z       
+    injectAnnotationNode.applyRefmap();       
+    injectAnnotationNode.withMethod(methods -> {          
+        // would cause targetting to fail if applyRefmap was not called          
+        methods.get(0).replace("II)Z", "IIF)Z");          
+        return methods;       
+    } 
+}
+```
+
+This will always remap regardless of whether you are in a dev environment or not, as long as there is a refmap key value pair for the remappable elmenets they will be remapped
+
 ### Note:
 All `AdjustableAnnotationNode` classes that are provided have `getAttribute`, `setAttribute` and `withAttribute` helper methods for querying and adjusting the annotation they represent. <br>
 `AdjustableAnnotationNode` can represent an annotation that is not recognised but there will be no helper methods, instead you can use:
