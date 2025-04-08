@@ -33,7 +33,7 @@ public class YourModMixinAnnotationAdjuster implements MixinAnnotationAdjuster {
             // You can also modify the node directly with use of the helper methods.
             return wrapOpNode.withAt(at -> {
                 at.get(0)
-                  .setOrdinal(1); // "ordinal = "
+                  .set(1); // "ordinal = "
                 return at;
             });
         }
