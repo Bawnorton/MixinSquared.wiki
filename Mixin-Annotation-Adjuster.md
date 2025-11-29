@@ -61,7 +61,7 @@ if(injectAnnotatioNode.getMethod().contains("someMethod(II)Z")) {
 }
 ```
 
-This will always remap regardless of whether you are in a dev environment or not, as long as there is a refmap key value pair for the remappable elmenets they will be remapped
+This will always remap regardless of whether you are in a dev environment or not, as long as there is a refmap key value pair for the remappable elemenets they will be remapped
 
 ### Note:
 All `AdjustableAnnotationNode` classes that are provided have `getAttribute`, `setAttribute` and `withAttribute` helper methods for querying and adjusting the annotation they represent. <br>
