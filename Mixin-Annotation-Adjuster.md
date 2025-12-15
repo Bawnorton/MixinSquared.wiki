@@ -5,7 +5,7 @@
 MixinSquared provides a way to manipulate the annotations used in Mixins that would normally be out of a user's control as other mod's mixins are not passed through their `IMixinConfigPlugin`.
 
 ## Implementation
-To use the adjuster is you need to implement the `MixinAnnotationAdjuster` interface and then register it.
+To use the adjuster you need to implement the `MixinAnnotationAdjuster` interface and then register it.
 ```java
 public class YourModMixinAnnotationAdjuster implements MixinAnnotationAdjuster {
     @Override
