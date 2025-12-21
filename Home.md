@@ -234,8 +234,8 @@ public abstract class TargetClassMixinSquared {
         <td>modifyExpressionValue</td>
     </tr>
     <tr>
-        <td><b>@ModifyReciever</b></td>
-        <td>modifyReciever</td>
+        <td><b>@ModifyReceiver</b></td>
+        <td>modifyReceiver</td>
     </tr>
     <tr>
         <td><b>@ModifyReturnValue</b></td>
